@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="popup.css">
+  <title>ScamSaathi</title>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h2>ScamSaathi</h2>
+      <p>AI Fraud Detector</p>
+    </div>
+    
+    <textarea id="messageInput" placeholder="Paste suspicious text here..."></textarea>
+    <button id="scanBtn">Scan Selected or Input Text</button>
+    
+    <div id="loading" class="hidden">Analyzing with AI...</div>
+    
+    <div id="resultCard" class="hidden">
+      <h3 id="resultTitle"></h3>
+      <div id="score"></div>
+      <ul id="reasonsList"></ul>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
